@@ -693,6 +693,19 @@
       "recoveryNotificationSent": true,
       "suppressOutage": true,
       "suppressRecovery": false
+    },
+    "openai:01M8PEZ6ST0071XMVZ4067FTR0": {
+      "provider": "openai",
+      "incidentId": "01M8PEZ6ST0071XMVZ4067FTR0",
+      "originalStatus": "resolved",
+      "lastKnownStatus": "resolved",
+      "firstDetectedAt": "2026-12-01T05:02:30.351Z",
+      "lastCheckedAt": "2026-12-01T05:02:30.351Z",
+      "sourceUpdatedAt": "2026-11-30T14:50:30Z",
+      "outageNotificationSent": false,
+      "recoveryNotificationSent": true,
+      "suppressOutage": true,
+      "suppressRecovery": false
     }
   }
 }
