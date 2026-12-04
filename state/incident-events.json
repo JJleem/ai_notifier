@@ -719,6 +719,19 @@
       "recoveryNotificationSent": true,
       "suppressOutage": true,
       "suppressRecovery": false
+    },
+    "openai:01M917EE0Y1DMFPWYC5PNV4KP1": {
+      "provider": "openai",
+      "incidentId": "01M917EE0Y1DMFPWYC5PNV4KP1",
+      "originalStatus": "investigating",
+      "lastKnownStatus": "investigating",
+      "firstDetectedAt": "2026-12-04T19:14:04.340Z",
+      "lastCheckedAt": "2026-12-04T19:14:04.340Z",
+      "sourceUpdatedAt": "2026-12-04T19:10:39Z",
+      "outageNotificationSent": true,
+      "recoveryNotificationSent": false,
+      "suppressOutage": false,
+      "suppressRecovery": false
     }
   }
 }
