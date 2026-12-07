@@ -732,6 +732,19 @@
       "recoveryNotificationSent": false,
       "suppressOutage": false,
       "suppressRecovery": false
+    },
+    "anthropic:ghh37vs48662": {
+      "provider": "anthropic",
+      "incidentId": "ghh37vs48662",
+      "originalStatus": "resolved",
+      "lastKnownStatus": "resolved",
+      "firstDetectedAt": "2026-12-07T16:13:18.226Z",
+      "lastCheckedAt": "2026-12-07T16:13:18.226Z",
+      "sourceUpdatedAt": "2026-12-07T08:21:35.557Z",
+      "outageNotificationSent": false,
+      "recoveryNotificationSent": true,
+      "suppressOutage": true,
+      "suppressRecovery": false
     }
   }
 }
