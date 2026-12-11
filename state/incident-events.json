@@ -758,6 +758,32 @@
       "recoveryNotificationSent": true,
       "suppressOutage": true,
       "suppressRecovery": false
+    },
+    "openai:01M9HNXJMJS7GX6CTBV93TCCWH": {
+      "provider": "openai",
+      "incidentId": "01M9HNXJMJS7GX6CTBV93TCCWH",
+      "originalStatus": "resolved",
+      "lastKnownStatus": "resolved",
+      "firstDetectedAt": "2026-12-11T11:45:50.503Z",
+      "lastCheckedAt": "2026-12-11T11:45:50.503Z",
+      "sourceUpdatedAt": "2026-12-11T06:27:21Z",
+      "outageNotificationSent": false,
+      "recoveryNotificationSent": true,
+      "suppressOutage": true,
+      "suppressRecovery": false
+    },
+    "anthropic:ny2cxjf1b0hr": {
+      "provider": "anthropic",
+      "incidentId": "ny2cxjf1b0hr",
+      "originalStatus": "resolved",
+      "lastKnownStatus": "resolved",
+      "firstDetectedAt": "2026-12-11T11:45:50.848Z",
+      "lastCheckedAt": "2026-12-11T11:45:50.848Z",
+      "sourceUpdatedAt": "2026-12-11T01:17:31.820Z",
+      "outageNotificationSent": false,
+      "recoveryNotificationSent": true,
+      "suppressOutage": true,
+      "suppressRecovery": false
     }
   }
 }
