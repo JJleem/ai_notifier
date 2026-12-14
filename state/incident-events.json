@@ -784,6 +784,19 @@
       "recoveryNotificationSent": true,
       "suppressOutage": true,
       "suppressRecovery": false
+    },
+    "openai:01M9RNR3B60NGC52DM88NQ673R": {
+      "provider": "openai",
+      "incidentId": "01M9RNR3B60NGC52DM88NQ673R",
+      "originalStatus": "monitoring",
+      "lastKnownStatus": "monitoring",
+      "firstDetectedAt": "2026-12-14T00:04:49.912Z",
+      "lastCheckedAt": "2026-12-14T00:04:49.912Z",
+      "sourceUpdatedAt": "2026-12-13T21:56:13Z",
+      "outageNotificationSent": true,
+      "recoveryNotificationSent": false,
+      "suppressOutage": false,
+      "suppressRecovery": false
     }
   }
 }
