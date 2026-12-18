@@ -810,6 +810,19 @@
       "recoveryNotificationSent": true,
       "suppressOutage": true,
       "suppressRecovery": false
+    },
+    "anthropic:2bh29nlrjdcv": {
+      "provider": "anthropic",
+      "incidentId": "2bh29nlrjdcv",
+      "originalStatus": "resolved",
+      "lastKnownStatus": "resolved",
+      "firstDetectedAt": "2026-12-18T16:50:05.865Z",
+      "lastCheckedAt": "2026-12-18T16:50:05.865Z",
+      "sourceUpdatedAt": "2026-12-18T15:59:24.838Z",
+      "outageNotificationSent": false,
+      "recoveryNotificationSent": true,
+      "suppressOutage": true,
+      "suppressRecovery": false
     }
   }
 }
