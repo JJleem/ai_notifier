@@ -836,6 +836,19 @@
       "recoveryNotificationSent": true,
       "suppressOutage": true,
       "suppressRecovery": false
+    },
+    "anthropic:vvbkfxvwkx5m": {
+      "provider": "anthropic",
+      "incidentId": "vvbkfxvwkx5m",
+      "originalStatus": "resolved",
+      "lastKnownStatus": "resolved",
+      "firstDetectedAt": "2026-12-27T15:43:53.077Z",
+      "lastCheckedAt": "2026-12-27T15:43:53.077Z",
+      "sourceUpdatedAt": "2026-12-27T13:14:16.719Z",
+      "outageNotificationSent": false,
+      "recoveryNotificationSent": true,
+      "suppressOutage": true,
+      "suppressRecovery": false
     }
   }
 }
